@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ja" data-langs="ja en zh th vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>トレーニングタイマー｜masataka sumida</title>
+<meta name="description" content="HIIT・タバタ・サーキットトレーニングに使える、シンプルなインターバルタイマー。iPhone・iPad・Android。">
+<link rel="icon" href="/assets/img/training-timer/icon.png">
+<link rel="stylesheet" href="/assets/style.css">
+<script>
+window.I18N = {
+  ja: {
+    title: "トレーニングタイマー｜masataka sumida",
+    home: "ほかのアプリ",
+    name: "トレーニングタイマー",
+    tagline: "HIIT・タバタ・サーキットトレーニングに使える、シンプルなインターバルタイマー。",
+    dl: "ダウンロード",
+    price: "無料でお使いいただけます（広告が表示されます）。",
+    shot1: "トレーニング中の画面", shot2: "メニューを作る画面", shot3: "メニューの一覧",
+    features: "できること",
+    f1_t: "ひと目でわかる",
+    f1_d: "大きなカウントダウンと色分けされたリングで、いまがトレーニング中か休憩中かがすぐわかります。切り替わりは音でもお知らせします。",
+    f2_t: "自由に設定",
+    f2_d: "準備時間、トレーニング時間と休憩時間、1セットの回数、セット数とセット間の休憩を決められます。",
+    f3_t: "メニューを保存",
+    f3_d: "よく使うメニューをいくつでも保存して、ワンタップで切り替えられます。あとから編集や削除もできます。",
+    f4_t: "アプリを開かずに確認",
+    f4_d: "iPhone ではロック画面と Dynamic Island に、Android では通知とホーム画面のウィジェットに残り時間を表示します。",
+    f5_t: "いろいろな画面に対応",
+    f5_d: "iPad、iPhone の横向き、iPhone Duo、Android のタブレットと折りたたみ端末に合わせて表示します。",
+    langs: "対応言語：日本語、英語、中国語（簡体字）、タイ語、ベトナム語",
+    info: "サポートとポリシー",
+    support: "サポート",
+    privacy: "プライバシーポリシー"
+  },
+  en: {
+    title: "Training Timer | masataka sumida",
+    home: "More apps",
+    name: "Training Timer",
+    tagline: "A simple interval timer for HIIT, Tabata and circuit training.",
+    dl: "Download on",
+    price: "Free, supported by ads.",
+    shot1: "The timer while you train", shot2: "Creating a training menu", shot3: "Your saved menus",
+    features: "Features",
+    f1_t: "See it at a glance",
+    f1_d: "The big countdown and the color-coded ring show whether it's time to work or rest, and sound cues tell you when each phase changes.",
+    f2_t: "Set it up your way",
+    f2_d: "Choose the preparation time, training and rest time, repetitions per set, and the number of sets with rest between them.",
+    f3_t: "Save your routines",
+    f3_d: "Save as many training menus as you like and switch between them with one tap. Edit or delete them anytime.",
+    f4_t: "Check without opening the app",
+    f4_d: "See the time left on the Lock Screen and in the Dynamic Island on iPhone, and in the notification and home screen widget on Android.",
+    f5_t: "Made for every screen",
+    f5_d: "The layout adapts to iPad, iPhone in landscape, iPhone Duo, and Android tablets and foldables.",
+    langs: "Languages: English, Japanese, Chinese (Simplified), Thai and Vietnamese",
+    info: "Support and policy",
+    support: "Support",
+    privacy: "Privacy Policy"
+  },
+  zh: {
+    title: "训练计时器 | masataka sumida",
+    home: "更多应用",
+    name: "训练计时器",
+    tagline: "适用于 HIIT、Tabata 和循环训练的简单间歇计时器。",
+    dl: "下载",
+    price: "本应用免费使用，含广告。",
+    shot1: "训练中的画面", shot2: "创建训练菜单", shot3: "已保存的训练菜单",
+    features: "功能",
+    f1_t: "一目了然",
+    f1_d: "醒目的倒计时和分色圆环让你一眼就能看出现在是训练还是休息。阶段切换时会有提示音。",
+    f2_t: "自由设置",
+    f2_d: "可设置准备时间、训练时间和休息时间、每组的次数，以及组数和组间休息时间。",
+    f3_t: "保存训练菜单",
+    f3_d: "可以保存任意数量的训练菜单，一键切换，随时编辑或删除。",
+    f4_t: "不打开应用也能查看",
+    f4_d: "在 iPhone 上，剩余时间显示在锁定屏幕和灵动岛上；在 Android 上，显示在通知和主屏幕小部件中。",
+    f5_t: "适配各种屏幕",
+    f5_d: "自动适配 iPad、iPhone 横屏、iPhone Duo，以及 Android 平板和折叠屏手机。",
+    langs: "支持语言：简体中文、英语、日语、泰语、越南语",
+    info: "支持与隐私",
+    support: "支持",
+    privacy: "隐私政策"
+  },
+  th: {
+    title: "Training Timer | masataka sumida",
+    home: "แอปอื่น ๆ",
+    name: "Training Timer",
+    tagline: "ตัวจับเวลาอินเทอร์วัลใช้งานง่าย สำหรับ HIIT ทาบาตะ และเซอร์กิตเทรนนิ่ง",
+    dl: "ดาวน์โหลดบน",
+    price: "ใช้งานได้ฟรี (มีโฆษณา)",
+    shot1: "หน้าจอระหว่างการฝึก", shot2: "หน้าจอสร้างเมนู", shot3: "รายการเมนูที่บันทึกไว้",
+    features: "ฟีเจอร์",
+    f1_t: "รู้ได้ทันที",
+    f1_d: "ตัวเลขนับถอยหลังขนาดใหญ่และวงแหวนที่แยกสีช่วยให้รู้ได้ทันทีว่าตอนนี้เป็นช่วงฝึกหรือช่วงพัก และมีเสียงแจ้งเมื่อเปลี่ยนช่วง",
+    f2_t: "ตั้งค่าได้ตามต้องการ",
+    f2_d: "กำหนดเวลาเตรียมตัว เวลาฝึกและเวลาพัก จำนวนครั้งต่อเซ็ต และจำนวนเซ็ตพร้อมเวลาพักระหว่างเซ็ตได้",
+    f3_t: "บันทึกเมนู",
+    f3_d: "บันทึกเมนูการฝึกได้ไม่จำกัด สลับได้ในแตะเดียว และแก้ไขหรือลบได้ทุกเมื่อ",
+    f4_t: "ดูได้โดยไม่ต้องเปิดแอป",
+    f4_d: "บน iPhone แสดงเวลาที่เหลือบนหน้าจอล็อกและ Dynamic Island ส่วนบน Android แสดงในการแจ้งเตือนและวิดเจ็ตบนหน้าจอหลัก",
+    f5_t: "รองรับทุกหน้าจอ",
+    f5_d: "ปรับการแสดงผลให้เหมาะกับ iPad, iPhone แนวนอน, iPhone Duo รวมถึงแท็บเล็ตและมือถือแบบพับได้ของ Android",
+    langs: "ภาษาที่รองรับ: ไทย อังกฤษ ญี่ปุ่น จีน (ตัวย่อ) และเวียดนาม",
+    info: "การสนับสนุนและนโยบาย",
+    support: "การสนับสนุน",
+    privacy: "นโยบายความเป็นส่วนตัว"
+  },
+  vi: {
+    title: "Training Timer | masataka sumida",
+    home: "Ứng dụng khác",
+    name: "Training Timer",
+    tagline: "Hẹn giờ ngắt quãng đơn giản cho HIIT, Tabata và tập luyện vòng tròn.",
+    dl: "Tải về trên",
+    price: "Ứng dụng miễn phí và có quảng cáo.",
+    shot1: "Màn hình khi đang tập", shot2: "Tạo bài tập", shot3: "Danh sách bài tập đã lưu",
+    features: "Tính năng",
+    f1_t: "Nhìn là biết ngay",
+    f1_d: "Đồng hồ đếm ngược cỡ lớn và vòng tròn phân màu cho bạn biết ngay đang là lúc tập hay lúc nghỉ. Âm thanh báo hiệu khi chuyển giai đoạn.",
+    f2_t: "Tùy chỉnh theo ý bạn",
+    f2_d: "Đặt thời gian chuẩn bị, thời gian tập và nghỉ, số lần mỗi set, số set và thời gian nghỉ giữa các set.",
+    f3_t: "Lưu bài tập",
+    f3_d: "Lưu bao nhiêu bài tập tùy thích và chuyển đổi chỉ với một chạm. Có thể sửa hoặc xóa bất cứ lúc nào.",
+    f4_t: "Xem mà không cần mở ứng dụng",
+    f4_d: "Trên iPhone, thời gian còn lại hiển thị trên Màn hình khóa và Dynamic Island; trên Android, trong thông báo và tiện ích màn hình chính.",
+    f5_t: "Phù hợp với mọi màn hình",
+    f5_d: "Giao diện tự điều chỉnh cho iPad, iPhone khi xoay ngang, iPhone Duo, cũng như máy tính bảng và điện thoại gập Android.",
+    langs: "Ngôn ngữ: Tiếng Việt, tiếng Anh, tiếng Nhật, tiếng Trung (giản thể) và tiếng Thái",
+    info: "Hỗ trợ và chính sách",
+    support: "Hỗ trợ",
+    privacy: "Chính sách quyền riêng tư"
+  }
+};
+</script>
+<script src="/assets/lang.js"></script>
+</head>
+<body class="app-training-timer">
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-name" href="/" data-i18n="home">ほかのアプリ</a>
+    <div class="lang-switch" role="group" aria-label="Language"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <img class="icon" src="/assets/img/training-timer/icon.png" alt="" width="112" height="112">
+    <div class="hero-text">
+      <h1 data-i18n="name">トレーニングタイマー</h1>
+      <p data-i18n="tagline">HIIT・タバタ・サーキットトレーニングに使える、シンプルなインターバルタイマー。</p>
+      <div class="stores">
+        <a class="store" href="https://apps.apple.com/app/id6476809491"><small data-i18n="dl">ダウンロード</small><strong>App Store</strong></a>
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.masatakasumida.trainingtimer"><small data-i18n="dl">ダウンロード</small><strong>Google Play</strong></a>
+      </div>
+      <p class="price" data-i18n="price">無料でお使いいただけます（広告が表示されます）。</p>
+    </div>
+  </div>
+
+  <div class="shots">
+    <img src="/assets/img/training-timer/ja_1_running.jpg" data-src="/assets/img/training-timer/{lang}_1_running.jpg" alt="トレーニング中の画面" data-i18n-alt="shot1" width="506" height="1100">
+    <img src="/assets/img/training-timer/ja_2_create.jpg" data-src="/assets/img/training-timer/{lang}_2_create.jpg" alt="メニューを作る画面" data-i18n-alt="shot2" width="506" height="1100" loading="lazy">
+    <img src="/assets/img/training-timer/ja_3_list.jpg" data-src="/assets/img/training-timer/{lang}_3_list.jpg" alt="メニューの一覧" data-i18n-alt="shot3" width="506" height="1100" loading="lazy">
+  </div>
+
+  <section>
+    <h2 data-i18n="features">できること</h2>
+    <div class="features">
+      <div class="feature"><h3 data-i18n="f1_t">ひと目でわかる</h3><p data-i18n="f1_d">大きなカウントダウンと色分けされたリングで、いまがトレーニング中か休憩中かがすぐわかります。切り替わりは音でもお知らせします。</p></div>
+      <div class="feature"><h3 data-i18n="f2_t">自由に設定</h3><p data-i18n="f2_d">準備時間、トレーニング時間と休憩時間、1セットの回数、セット数とセット間の休憩を決められます。</p></div>
+      <div class="feature"><h3 data-i18n="f3_t">メニューを保存</h3><p data-i18n="f3_d">よく使うメニューをいくつでも保存して、ワンタップで切り替えられます。あとから編集や削除もできます。</p></div>
+      <div class="feature"><h3 data-i18n="f4_t">アプリを開かずに確認</h3><p data-i18n="f4_d">iPhone ではロック画面と Dynamic Island に、Android では通知とホーム画面のウィジェットに残り時間を表示します。</p></div>
+      <div class="feature"><h3 data-i18n="f5_t">いろいろな画面に対応</h3><p data-i18n="f5_d">iPad、iPhone の横向き、iPhone Duo、Android のタブレットと折りたたみ端末に合わせて表示します。</p></div>
+    </div>
+    <p class="price" data-i18n="langs">対応言語：日本語、英語、中国語（簡体字）、タイ語、ベトナム語</p>
+  </section>
+
+  <section>
+    <h2 data-i18n="info">サポートとポリシー</h2>
+    <div class="links">
+      <a href="https://training-timer-38c03.web.app/support/" data-i18n="support">サポート</a>
+      <a href="https://training-timer-38c03.web.app/privacy/" data-i18n="privacy">プライバシーポリシー</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><a href="/">masataka sumida</a> · <a href="mailto:app.masatakasumida@gmail.com">app.masatakasumida@gmail.com</a></p>
+    <p>© 2026 masataka sumida</p>
+  </div>
+</footer>
+</body>
+</html>
