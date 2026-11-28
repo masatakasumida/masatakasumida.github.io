@@ -28,6 +28,11 @@ masataka sumida のホームページと、アプリの紹介ページです。G
 sips -s format jpeg -s formatOptions 82 -Z 1100 <元の画像>.png --out assets/img/<アプリ>/<言語>_<番号>_<名前>.jpg
 ```
 
+## ストアのバッジ
+- App Store：`assets/img/badges/appstore_<言語>.svg`。Apple の [App Store Marketing Tools](https://toolbox.marketingtools.apple.com/) の公式のバッジ（黒）を、そのまま置いています。形や色を変えてはいけません。使えるのは、App Store で公開中のアプリだけです（公開前のアプリには「近日公開」の文字を出す）。
+- バッジを置いたページのフッタには、Apple の商標の表記（`legal`）を入れます。
+- Google Play：公式のバッジは Partner Marketing Hub（ログインが必要）から取ります。いまは文字のボタンです。
+
 ## アプリを足すとき
 1. `assets/img/<アプリ>/` にアイコンとスクリーンショットを置く
 2. `apps/<アプリ>/index.html` を、ほかのアプリのページをまねて作る

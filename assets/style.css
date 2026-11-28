@@ -93,11 +93,13 @@ h2 { font-size: 1.4rem; margin: 0 0 20px; }
 .stores { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-top: 20px; }
 .store {
   display: inline-flex; flex-direction: column; justify-content: center; min-width: 150px;
-  padding: 8px 18px; border-radius: 12px; background: var(--text); color: var(--bg);
+  height: 48px; padding: 0 18px; border-radius: 10px; background: var(--text); color: var(--bg);
   text-decoration: none; line-height: 1.3;
 }
 .store small { font-size: .72rem; opacity: .8; }
-.store strong { font-size: 1.1rem; }
+.store strong { font-size: 1.05rem; }
+.badge { display: inline-block; line-height: 0; }
+.badge img { height: 48px; width: auto; }
 .store.soon { background: transparent; color: var(--muted); border: 1px dashed var(--muted); }
 .price { color: var(--muted); font-size: .9rem; margin-top: 10px; }
 
@@ -120,3 +122,4 @@ h2 { font-size: 1.4rem; margin: 0 0 20px; }
 /* フッタ */
 .site-footer { border-top: 1px solid var(--line); margin-top: 48px; padding: 24px 0 40px; color: var(--muted); font-size: .9rem; }
 .site-footer p { margin: 4px 0; }
+.site-footer .legal { font-size: .78rem; }

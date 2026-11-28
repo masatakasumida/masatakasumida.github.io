@@ -10,6 +10,8 @@
 <script>
 window.I18N = {
   ja: {
+    appstore_alt: "App Store からダウンロード",
+    legal: "Apple、Apple のロゴ、App Store は、米国その他の国や地域で登録された Apple Inc. の商標です。",
     title: "トレーニングタイマー｜masataka sumida",
     home: "ほかのアプリ",
     name: "トレーニングタイマー",
@@ -34,6 +36,8 @@ window.I18N = {
     privacy: "プライバシーポリシー"
   },
   en: {
+    appstore_alt: "Download on the App Store",
+    legal: "Apple, the Apple logo and App Store are trademarks of Apple Inc., registered in the U.S. and other countries.",
     title: "Training Timer | masataka sumida",
     home: "More apps",
     name: "Training Timer",
@@ -58,6 +62,8 @@ window.I18N = {
     privacy: "Privacy Policy"
   },
   zh: {
+    appstore_alt: "在 App Store 下载",
+    legal: "Apple、Apple 标志和 App Store 是 Apple Inc. 在美国和其他国家和地区注册的商标。",
     title: "训练计时器 | masataka sumida",
     home: "更多应用",
     name: "训练计时器",
@@ -82,6 +88,8 @@ window.I18N = {
     privacy: "隐私政策"
   },
   th: {
+    appstore_alt: "ดาวน์โหลดบน App Store",
+    legal: "Apple, โลโก้ Apple และ App Store เป็นเครื่องหมายการค้าของ Apple Inc. ที่จดทะเบียนในสหรัฐอเมริกาและประเทศอื่นๆ",
     title: "Training Timer | masataka sumida",
     home: "แอปอื่น ๆ",
     name: "Training Timer",
@@ -106,6 +114,8 @@ window.I18N = {
     privacy: "นโยบายความเป็นส่วนตัว"
   },
   vi: {
+    appstore_alt: "Tải về trên App Store",
+    legal: "Apple, logo Apple và App Store là nhãn hiệu của Apple Inc., đã được đăng ký tại Hoa Kỳ và các quốc gia khác.",
     title: "Training Timer | masataka sumida",
     home: "Ứng dụng khác",
     name: "Training Timer",
@@ -148,7 +158,7 @@ window.I18N = {
       <h1 data-i18n="name">トレーニングタイマー</h1>
       <p data-i18n="tagline">HIIT・タバタ・サーキットトレーニングに使える、シンプルなインターバルタイマー。</p>
       <div class="stores">
-        <a class="store" href="https://apps.apple.com/app/id6476809491"><small data-i18n="dl">ダウンロード</small><strong>App Store</strong></a>
+        <a class="badge" href="https://apps.apple.com/app/id6476809491"><img src="/assets/img/badges/appstore_ja.svg" data-src="/assets/img/badges/appstore_{lang}.svg" alt="App Store からダウンロード" data-i18n-alt="appstore_alt" height="48"></a>
         <a class="store" href="https://play.google.com/store/apps/details?id=com.masatakasumida.trainingtimer"><small data-i18n="dl">ダウンロード</small><strong>Google Play</strong></a>
       </div>
       <p class="price" data-i18n="price">無料でお使いいただけます（広告が表示されます）。</p>
@@ -185,6 +195,7 @@ window.I18N = {
 <footer class="site-footer">
   <div class="wrap">
     <p><a href="/">masataka sumida</a> · <a href="mailto:app.masatakasumida@gmail.com">app.masatakasumida@gmail.com</a></p>
+    <p class="legal" data-i18n="legal">Apple、Apple のロゴ、App Store は、米国その他の国や地域で登録された Apple Inc. の商標です。</p>
     <p>© 2026 masataka sumida</p>
   </div>
 </footer>
