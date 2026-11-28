@@ -31,7 +31,7 @@ sips -s format jpeg -s formatOptions 82 -Z 1100 <元の画像>.png --out assets/
 ## ストアのバッジ
 - App Store：`assets/img/badges/appstore_<言語>.svg`。Apple の [App Store Marketing Tools](https://toolbox.marketingtools.apple.com/) の公式のバッジ（黒）を、そのまま置いています。形や色を変えてはいけません。使えるのは、App Store で公開中のアプリだけです（公開前のアプリには「近日公開」の文字を出す）。
 - バッジを置いたページのフッタには、Apple の商標の表記（`legal`）を入れます。
-- Google Play：公式のバッジは Partner Marketing Hub（ログインが必要）から取ります。いまは文字のボタンです。
+- Google Play：`assets/img/badges/googleplay_<言語>.png`。Google の Partner Marketing Hub からダウンロードした公式の「Get it on Google Play」バッジ（Digital 版の PNG）を、そのまま置いています。公開前のアプリに使う「Pre-register」のバッジとまちがえないこと。Google の商標の表記も `legal` に入れます。
 
 ## アプリを足すとき
 1. `assets/img/<アプリ>/` にアイコンとスクリーンショットを置く
